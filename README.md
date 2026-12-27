@@ -2,10 +2,11 @@
 
 Мои приложения для Android. Чёрные, из точек и капель ⚫️⚪️
 
-- **blaxy дневник** (раньше blaxymesh): неофициальный школьный дневник для Android: уроки, домашка, оценки, виджеты. Вся Россия. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymesh/raw/main/apk/blaxymesh-1.5.apk)
-- **blaxymax**: мессенджер MAX в чёрном стекле, неофициальный. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymesh/raw/main/apk/blaxymax-2.3.apk)
-- **blaxycalc**: калькулятор с решением по шагам: столбик, дроби, пропорции, уравнения. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymesh/raw/main/apk/blaxycalc-1.2.apk)
-- **blaxystore**: магазин всех моих приложений: скачать, обновить, удалить. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymesh/raw/main/apk/blaxystore-1.2.apk)
+- **blaxy дневник** (раньше blaxymesh): неофициальный школьный дневник для Android: уроки, домашка, оценки, виджеты. Вся Россия. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxymesh-1.5.apk)
+- **blaxymax**: мессенджер MAX в чёрном стекле, неофициальный. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxymax-2.3.apk)
+- **blaxycalc**: калькулятор с решением по шагам: столбик, дроби, пропорции, уравнения. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxycalc-1.2.apk)
+- **blaxy AI**: чат с нейросетями, управление файлами телефона и запуск Claude Code. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxyai-2.0.apk)
+- **blaxystore**: магазин всех моих приложений: скачать, обновить, удалить. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxystore-1.3.apk)
 
 Проще всего поставить **blaxystore**, остальное скачается и обновится из него.
 
