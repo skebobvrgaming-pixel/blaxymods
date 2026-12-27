@@ -1,2 +1,25 @@
-# blaxymesh
-Неофициальный дневник МЭШ для Android. Чёрный, из точек и капель ⚫️⚪️  Уроки, домашка, оценки, ЦДЗ и репетитор с ИИ. Тут 
+# blaxymods
+
+Мои приложения для Android. Чёрные, из точек и капель ⚫️⚪️
+
+- **blaxymesh**: неофициальный школьный дневник для Android: уроки, домашка, оценки, виджеты. Вся Россия. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymesh/raw/main/apk/blaxymesh-1.4.apk)
+- **blaxymax**: мессенджер MAX в чёрном стекле, неофициальный. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymesh/raw/main/apk/blaxymax-2.2.apk)
+- **blaxycalc**: калькулятор с решением по шагам: столбик, дроби, пропорции, уравнения. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymesh/raw/main/apk/blaxycalc-1.1.apk)
+- **blaxystore**: магазин всех моих приложений: скачать, обновить, удалить. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymesh/raw/main/apk/blaxystore-1.0.apk)
+
+Проще всего поставить **blaxystore**, остальное скачается и обновится из него.
+
+Канал: Telegram @blaxymesh
+
+---
+
+### Для агента, который продолжит работу
+
+Исходники каждого приложения лежат в его папке в зашифрованном `src.enc`. Открыть их может только владелец своим файлом `blaxy-key.jks`:
+
+```sh
+sh unlock.sh /путь/blaxy-key.jks   # всё раскроется в work/, начни с work/common/README.md
+sh lock.sh /путь/blaxy-key.jks     # закрыть обратно перед commit
+```
+
+Нет ключа: попроси владельца приложить файл, обойти это нельзя. Ключ и папку `work/` сюда не выкладывать.

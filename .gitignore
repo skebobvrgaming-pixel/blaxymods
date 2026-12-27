@@ -1,0 +1,5 @@
+work/
+*.jks
+*.apk
+!apk/*.apk
+*.idsig
