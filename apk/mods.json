@@ -40,25 +40,25 @@
    "id": "ai",
    "pkg": "xyz.blaxy.ai",
    "name": "blaxy AI",
-   "v": "2.0",
-   "code": 5,
-   "file": "blaxyai-2.0.apk",
-   "size": 12198897,
-   "sha256": "088b47c9a02fb39b8373fc967742146bfc91d6ad82480c0d0624fabba86b646b",
+   "v": "2.1",
+   "code": 6,
+   "file": "blaxyai-2.1.apk",
+   "size": 12416183,
+   "sha256": "dd6e80acf6f8d6385decf1b409c4d8f343550a2f6a276bcf549cbf9d8cd23791",
    "text": "Нейросети в одном месте: чат, управление телефоном и Claude Code",
-   "new": "• новый вид из точек и вкладки\n• уровень мышления\n• нейросеть управляет файлами и командами телефона\n• запуск Claude Code по подписке"
+   "new": "• Claude Code прямо в приложении, а не в окне Termux\n• root для Claude Code: спрашивает на каждую команду\n• новый значок"
   },
   {
    "id": "store",
    "pkg": "xyz.blaxy.store",
    "name": "blaxystore",
-   "v": "1.3",
-   "code": 4,
-   "file": "blaxystore-1.3.apk",
-   "size": 406163,
-   "sha256": "de6d11fb84de83b8e41c7fa849a14906b7a4253594ccc4bf024b0a4eb19758be",
+   "v": "1.4",
+   "code": 5,
+   "file": "blaxystore-1.4.apk",
+   "size": 389779,
+   "sha256": "5dc6da8b5862bcaa3bd8608a5464c9ae4fde81ae8b52961bf2c003501a0d50b7",
    "text": "Магазин всех моих приложений: скачать, обновить, удалить",
-   "new": "• новый мод: blaxy AI"
+   "new": "• новый значок и картинки у blaxy AI"
   }
  ]
 }
