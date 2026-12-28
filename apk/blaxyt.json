@@ -1,11 +1,11 @@
 {
- "v": 3,
- "name": "1.2",
+ "v": 4,
+ "name": "1.3",
  "api": 1,
  "tiktok": "47.9.3",
- "file": "blaxyT-up-3.zip",
- "size": 464588,
- "sha256": "5422af467035e1401c29e4f5e12b4f5d2bda9e426f11f91829e1826dc0c192ac",
- "sig": "WojNlJeZQiHYHjTpDn4f4oG9lW9YlXXCuEzyvlz8JJj1oGmWMJfc5UtLnFy/pDsRdNQcY9UG/kJIviC6UHjmploZl98s7DxO9VkAUI9OQJOg8fsW7Zzh9VHv6Lhi56LFlUT3B8pPFkTSad+MiBXTwMrXi+cBNcuGhNGzBo6jztHdDXK0KC5jJGBHqYp8mQ5Df3dgDqcBZNcACk06M2naCEH1qAARx7I5tAR9NPD0y2KVQRLf4PgScQZvtoj3kAQPR87VXdnSO36/ppV6JTB4IaNABqddP9pUBwCjfEzKW1Z78bf16YNiYUyIQ3jYpM6DsDljNDyL5LF9RRF3UND8Um5S3bCiP3gvWaN4eNB6u4tNWCRGkxQMlTY2g/TAZkAOJ8TGePphqbyjEncWgjBpnvIAy5RJepiEtpGZrevh74Dr9Qd2nCZaKbwh2t3xXcedQQLju5QiccbqpvTyzTP+WGuTm5vbi9EC6r+5MbPjRZ2oYrmyH6NAy4X0jcdic+jM",
- "new": "• снег и часы из точек, таймер сна\n• громкость из точек и быстрая панель: подержи «Главную»\n• свет по краям, отмена скачивания, поиск по настройкам\n• капля и волна легче для телефона"
+ "file": "blaxyT-up-4.zip",
+ "size": 476039,
+ "sha256": "99e97abe68acb05ca11276d16a707bd3e7f7570da5b33c047cf180c71715a96a",
+ "sig": "G4kCyFI/QYUTWwrsezFbWGLYtOTM2AbOJduSyR4YSRBGegmtE+L6WvyCvj1QxuzjZ3mGhuX8NhC6Vaoedjy3b8fXsT/V1bndXjgC2v2ejSc77JsFi6Ur3xzExjZs2WNHtVGdeOK9WzIqUnPwaIYowILnxm+S8iAo9PQcB9l1rjTfyc9E91c5f/ZrZphxXh1qB9o4CXTv7A3Lg+gGSgsioYO86DizKGVCltTg0oVPe6CxVQW+R2jd6svCKq7emrTWIQUd1J8/gPCLhVjV/nSaha0+C2aViHQwIWdDuQB95jf+3KYOX6N/KHlb01wGFQFYR3Do4iGSAxMEov15diSt+mV/N2yfeg+sTmrJnRf0AY1tYt331lvqjMNpb76sQ+/a/3zyCOsOgvFVoMmpVFaBlgixI6+sF3+J30djl8hMsuv933jT1An6NMFDKUj3k1amRLLihUNU6vGdPwXOJKrUh+OslhcA6i05m/plk45OClZmqVU00uQhgvTnS9uJENHv",
+ "new": "• скорость видео, полные числа, перемотка на всех видео\n• комментарии: точное время, копирование, стоп-слова, ответы сразу\n• вопрос перед лайком и подпиской, профили и истории без отметки\n• новое почти не проверено: мешает, выключи в настройках"
 }
