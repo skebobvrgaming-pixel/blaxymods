@@ -40,13 +40,13 @@
    "id": "ai",
    "pkg": "xyz.blaxy.ai",
    "name": "blaxy AI",
-   "v": "2.3",
-   "code": 8,
-   "file": "blaxyai-2.3.apk",
-   "size": 12444855,
-   "sha256": "bd0e4d3ee56625bcaafb3c143fa290701c34f103de0d912c57a2c91bd5222f51",
+   "v": "2.4",
+   "code": 9,
+   "file": "blaxyai-2.4.apk",
+   "size": 12448951,
+   "sha256": "b239a8e7938829f7cf10d7cca3dcd114c8880815f98eeefe19fef07159dc177e",
    "text": "Нейросети в одном месте: чат, управление телефоном и Claude Code",
-   "new": "• в «Модах» появился blaxyT патчер"
+   "new": "• «Код» запускается, даже когда Termux спит\n• исправлен запуск «Кода» на новом Termux"
   },
   {
    "id": "patcher",
