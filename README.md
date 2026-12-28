@@ -6,10 +6,9 @@
 - **blaxymax**: мессенджер MAX в чёрном стекле, неофициальный. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxymax-2.4.apk)
 - **blaxycalc**: калькулятор с решением по шагам: столбик, дроби, пропорции, уравнения. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxycalc-1.3.apk)
 - **blaxy AI**: чат с нейросетями, управление файлами телефона и запуск Claude Code. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxyai-2.2.apk)
-- **blaxystore**: магазин всех моих приложений: скачать, обновить, удалить. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxystore-1.5.apk)
 - **blaxyT**: неофициальный мод TikTok из точек, собирается на твоём телефоне. Ранний тест: [скачать патчер](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxyT-patcher-0.2.apk), сначала [прочитай](https://github.com/skebobvrgaming-pixel/blaxymods/tree/main/blaxyt)
 
-Проще всего поставить **blaxystore**, остальное скачается и обновится из него.
+Обновления и остальные приложения есть внутри каждого: пункт «Обновления и моды».
 
 Канал: Telegram @blaxymesh
 

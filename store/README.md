@@ -1,5 +1,5 @@
 # blaxystore
 
-Магазин всех моих приложений: скачать, обновить, удалить. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxystore-1.5.apk)
+Снят с раздачи 28.12.2026: Play Защита блокирует установку. Приложения обновляются сами, магазин для этого не нужен.
 
 **Для агента:** исходники в `src.enc`, открываются из корня командой `sh unlock.sh /путь/blaxy-key.jks`. После этого читай `work/common/README.md`, потом `work/store/README.md`.
