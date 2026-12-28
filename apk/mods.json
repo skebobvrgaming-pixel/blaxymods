@@ -64,13 +64,13 @@
    "id": "store",
    "pkg": "xyz.blaxy.store",
    "name": "blaxystore",
-   "v": "1.4",
-   "code": 5,
-   "file": "blaxystore-1.4.apk",
-   "size": 389779,
-   "sha256": "5dc6da8b5862bcaa3bd8608a5464c9ae4fde81ae8b52961bf2c003501a0d50b7",
+   "v": "1.5",
+   "code": 6,
+   "file": "blaxystore-1.5.apk",
+   "size": 430739,
+   "sha256": "2eb7b47fa9fa43f8568e57be5b2708bcd53b67d99c92920458257bacb3c3c27f",
    "text": "Магазин всех моих приложений: скачать, обновить, удалить",
-   "new": "• новый значок и картинки у blaxy AI"
+   "new": "• видит, что blaxyT патчер уже установлен\n• значок и картинки патчера"
   }
  ]
 }
