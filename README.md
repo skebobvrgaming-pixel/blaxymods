@@ -2,7 +2,7 @@
 
 Мои приложения для Android. Чёрные, из точек и капель ⚫️⚪️
 
-- **blaxy дневник** (раньше blaxymesh): неофициальный школьный дневник для Android: уроки, домашка, оценки, виджеты. Вся Россия. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxymesh-1.9.apk)
+- **blaxy дневник** (раньше blaxymesh): неофициальный школьный дневник для Android: уроки, домашка, оценки, виджеты. Вся Россия. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxymesh-2.0.apk)
 - **blaxymax**: мессенджер MAX в чёрном стекле, неофициальный. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxymax-3.0.apk)
 - **blaxycalc**: калькулятор с решением по шагам: столбик, дроби, пропорции, уравнения. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxycalc-1.6.apk)
 - **blaxy AI**: чат с нейросетями, управление файлами телефона и запуск Claude Code. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxyai-2.6.apk)
