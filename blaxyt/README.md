@@ -8,7 +8,7 @@
 
 ## Скачать
 
-**[blaxyT патчер 0.6, тест](<https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxyT-patcher-0.6.apk>)**, 2 МБ, Android 8 и новее, телефон arm64
+**[blaxyT патчер 0.7, тест](<https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxyT-patcher-0.7.apk>)**, 2 МБ, Android 8 и новее, телефон arm64
 
 Самого TikTok внутри нет. Патчер открывает страницу APKMirror, ты скачиваешь официальный TikTok, и мод собирается прямо на телефоне.
 
