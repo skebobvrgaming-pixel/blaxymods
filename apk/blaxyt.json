@@ -1,11 +1,11 @@
 {
- "v": 6,
- "name": "1.5",
+ "v": 7,
+ "name": "1.6",
  "api": 1,
  "tiktok": "47.9.3",
- "file": "blaxyT-up-6.zip",
- "size": 632959,
- "sha256": "005dc4b6dc8b146d226941433c0bdd84e627c14255c6bdc57d7cafcb60e3aa88",
- "sig": "I0Ye75RF6n3sc9uD0sJRa8PSQB93CknGupMBtN47wInWEAS9+plZlOSZb9Y74vTwSvIdR/i/L5O4UnaqoTxgQJVj6cOBQkYTumlvkz7j/P8IjylE8H2ddFQV4G6mJu8MPWO3mBF9nY3pb82TiBsUU55/STZp8loy1LvxzCbw34LoMJLVCkjC65geTBjuAG+2gDaDaEEgjInMiyl6Y9X3JpDCiij6odKsvQaoDeZEwr+0lIX1EtrKvEeyDfVWECO81xeTBmz7t5v07ABYAa4PbQf1fLb0Y6qWp/hdwyE/UGZ80qGSKmMG3O1UVrVPOCiBEDppJ00jY7F29M/vCwbCK1QzGSUYIzjHQ45gmPUlvPRnCyAiKCGcVFp0koucfO0u8K9I6gQo/4WDhIU67CaUTYHekCCpvxwGaso5BCh5PcBp6jn/Ibai4XDPGu59G7InOEt/cWoJPnvPyXfsT1xmULekUq+pp5KiV9P8zqWYz0hTp6qK9YLNyGf2VbPDCV6J",
- "new": "• время под каждым видео до секунды\n• пропуск рекламы по словам в субтитрах, на волне красные точки\n• формы аватарок, Material 3 вместо точек\n• частота кадров и размытие в движении\n• перемотка двойным касанием с краю\n• в настоящей ленте ещё не проверено: мешает, выключи в настройках"
+ "file": "blaxyT-up-7.zip",
+ "size": 656635,
+ "sha256": "5c9cc0d86c7e809db275917623b79297286da44b2fda1843bf2b93d8f82b3cf1",
+ "sig": "D9l8N0OYRo69yHs9ecvIE63KMhKRGKaxr4+WbDQB/g1YUl4oh7o8r0vtBxVFKeyKRtU/kX/4LlgkjYYXmpmqwz6wdg1ZULUPNTM3l0vMgo1ct0sBu/4FPW1GwA6NYc/8k9a1qP0kTiBVhO5vfc2iByA1EmQz3VWQzG7QFSSg5MTz2Rg6FaqDnORK8eWKirXDpTK0FBPJ9VitUsAbf6Ee/DhBizzls2NifyCemtAv4LXLATiTt5sIqOgOfNn4C1B5ZA+O6ZS1vFUB0htpfXmyjhFz8SUOaBBJupLhR+B6zgl4iFZPGrfTc0tDUxM9IuVtazbonRJCs0/Iji1PDZ5GAXvnU22Kx4hA/vX1a1fCQtFfDBQ2ZyT8HzLca/Y+ExU+Fmq5C1Ow4+y4ftQ1MyPTsD4JY4piHVguy0V/jjpZiuO8zPJv94wfnuXSY3rJZF3UH/LF27igf6+WnRLzhWJqs4on3pibiqIJ9/Dt5xBrjN+LLlA7Q/fMxWBecpCR+nwe",
+ "new": "• пять стилей: Material 3 Expressive, Material You, Fluent, Liquid Glass и наши точки, у каждого своя нижняя панель\n• свой акцентный цвет и цвет лайка\n• громкость и яркость тянутся пальцем, без ступенек\n• «О видео», девять быстрых кнопок, отсвет видео, глубина листания\n• громкость пальцем и новые окна вживую ещё не проверены: мешает, выключи в настройках"
 }
