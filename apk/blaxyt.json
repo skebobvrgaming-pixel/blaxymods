@@ -1,11 +1,11 @@
 {
- "v": 5,
- "name": "1.4",
+ "v": 6,
+ "name": "1.5",
  "api": 1,
  "tiktok": "47.9.3",
- "file": "blaxyT-up-5.zip",
- "size": 603844,
- "sha256": "ee4fd2be07769af41beaf0ee785e7ebf769b65b78e996aab4edd359e4dd4282d",
- "sig": "a+idrICAYG1zJgWpBzQvELBkpXOk67PokOZB7eetIc790GL0Nf2yikjua8OseKKQqNwn4BlhNjMn8oDo8NRvMwi5fJsE2SAcquaV4flVDvqMqe7fi/xZyhAM+y66Go8saBHXU3VQKd48hXinkeMPaVyoJU9+6fVet7RLEvC9JL4hmNfYlmyI63CLuYTOuDvK7p+wfpBHlk1IX35dgHj8XIv2EwUL2zK+8T4HTr8XdUkYWzjHPX/mY73vIeS9Zl+KuwicJSk4Gtx4hsIZhJRBAsfnvt3YQAUhBNBcNIO0EwZyotluSYUA1ekO64f4P0rIZh5lITLNVzY1bIXO1QuAqQVi0j7vKSxyKsKLOEJbMxjmeFRPykyI0vwVDLhsQb/U3n9K/ASp2VWNwUBuMommxDLu4UjwGDx2lSOnisRIpkkpH0QkmRuFzXTdsWwq3Uyy8s9arKRmDGmhFUJJ4IJYxoD/aXh+H1NbG+Eux9YP1wFkWmZx1Ux8w5nQb5pin2PW",
- "new": "• копирование комментария без имени автора\n• своя картинка лайка и плавная печать\n• объёмный снег вместо точек\n• новые значки приходят только с патчером 0.6\n• новое почти не проверено: мешает, выключи в настройках"
+ "file": "blaxyT-up-6.zip",
+ "size": 632959,
+ "sha256": "005dc4b6dc8b146d226941433c0bdd84e627c14255c6bdc57d7cafcb60e3aa88",
+ "sig": "I0Ye75RF6n3sc9uD0sJRa8PSQB93CknGupMBtN47wInWEAS9+plZlOSZb9Y74vTwSvIdR/i/L5O4UnaqoTxgQJVj6cOBQkYTumlvkz7j/P8IjylE8H2ddFQV4G6mJu8MPWO3mBF9nY3pb82TiBsUU55/STZp8loy1LvxzCbw34LoMJLVCkjC65geTBjuAG+2gDaDaEEgjInMiyl6Y9X3JpDCiij6odKsvQaoDeZEwr+0lIX1EtrKvEeyDfVWECO81xeTBmz7t5v07ABYAa4PbQf1fLb0Y6qWp/hdwyE/UGZ80qGSKmMG3O1UVrVPOCiBEDppJ00jY7F29M/vCwbCK1QzGSUYIzjHQ45gmPUlvPRnCyAiKCGcVFp0koucfO0u8K9I6gQo/4WDhIU67CaUTYHekCCpvxwGaso5BCh5PcBp6jn/Ibai4XDPGu59G7InOEt/cWoJPnvPyXfsT1xmULekUq+pp5KiV9P8zqWYz0hTp6qK9YLNyGf2VbPDCV6J",
+ "new": "• время под каждым видео до секунды\n• пропуск рекламы по словам в субтитрах, на волне красные точки\n• формы аватарок, Material 3 вместо точек\n• частота кадров и размытие в движении\n• перемотка двойным касанием с краю\n• в настоящей ленте ещё не проверено: мешает, выключи в настройках"
 }
