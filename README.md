@@ -2,12 +2,12 @@
 
 Мои приложения для Android. Чёрные, из точек и капель ⚫️⚪️
 
-- **blaxy дневник** (раньше blaxymesh): неофициальный школьный дневник для Android: уроки, домашка, оценки, виджеты. Вся Россия. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxymesh-1.7.apk)
-- **blaxymax**: мессенджер MAX в чёрном стекле, неофициальный. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxymax-2.5.apk)
-- **blaxycalc**: калькулятор с решением по шагам: столбик, дроби, пропорции, уравнения. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxycalc-1.4.apk)
-- **blaxy AI**: чат с нейросетями, управление файлами телефона и запуск Claude Code. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxyai-2.4.apk)
+- **blaxy дневник** (раньше blaxymesh): неофициальный школьный дневник для Android: уроки, домашка, оценки, виджеты. Вся Россия. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxymesh-1.8.apk)
+- **blaxymax**: мессенджер MAX в чёрном стекле, неофициальный. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxymax-2.6.apk)
+- **blaxycalc**: калькулятор с решением по шагам: столбик, дроби, пропорции, уравнения. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxycalc-1.5.apk)
+- **blaxy AI**: чат с нейросетями, управление файлами телефона и запуск Claude Code. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxyai-2.5.apk)
 - **blaxyT**: неофициальный мод TikTok из точек, собирается на твоём телефоне. Ранний тест: [скачать патчер](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxyT-patcher-0.5.apk), сначала [прочитай](https://github.com/skebobvrgaming-pixel/blaxymods/tree/main/blaxyt)
-- **blaxyGram**: неофициальный клиент Telegram из точек и стекла. Пока личная сборка, скачать нельзя: [подробнее](https://github.com/skebobvrgaming-pixel/blaxymods/tree/main/gram)
+- **blaxyGram**: неофициальный Telegram из точек и стекла, плагины и фильтры. [Скачать](https://github.com/skebobvrgaming-pixel/blaxymods/raw/main/apk/blaxyGram-1.0.apk). GPL-2.0, код blaxyGram даём по запросу в канале [@blaxymesh](https://t.me/blaxymesh)
 
 Обновления и остальные приложения есть внутри каждого: пункт «Обновления и моды».
 

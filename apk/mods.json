@@ -4,49 +4,49 @@
    "id": "mesh",
    "pkg": "xyz.blaxy.mesh",
    "name": "blaxy дневник",
-   "v": "1.7",
-   "code": 22,
-   "file": "blaxymesh-1.7.apk",
+   "v": "1.8",
+   "code": 23,
+   "file": "blaxymesh-1.8.apk",
    "size": 571395,
-   "sha256": "77b8f92096a1e0a188777e7147da79e8a794f12409e54a86e3c471ed0e77ebbe",
+   "sha256": "3c258197b596e1c5e86dfcb4f3c019e49237e3b5d6bf5a97d61161b5ba19d950",
    "text": "Школьный дневник: уроки, домашка, оценки и виджеты",
-   "new": "• в «Модах» появился blaxyT патчер"
+   "new": "• в «Модах» появился blaxyGram, неофициальный Telegram из точек и стекла"
   },
   {
    "id": "max",
    "pkg": "xyz.blaxy.max",
    "name": "blaxymax",
-   "v": "2.5",
-   "code": 12,
-   "file": "blaxymax-2.5.apk",
+   "v": "2.6",
+   "code": 13,
+   "file": "blaxymax-2.6.apk",
    "size": 258768,
-   "sha256": "e0f635572bff0ab812a8c8289a25a2b266b5d70ec34a4eb152c29c6cb290ad75",
+   "sha256": "fa135685c6166c84464c7726a5063ad0a2df693db2e305c7ab8f90566699f5ab",
    "text": "Мессенджер MAX в чёрном стекле",
-   "new": "• в «Модах» появился blaxyT патчер"
+   "new": "• в «Модах» появился blaxyGram, неофициальный Telegram из точек и стекла"
   },
   {
    "id": "calc",
    "pkg": "xyz.blaxy.calc",
    "name": "blaxycalc",
-   "v": "1.4",
-   "code": 5,
-   "file": "blaxycalc-1.4.apk",
+   "v": "1.5",
+   "code": 6,
+   "file": "blaxycalc-1.5.apk",
    "size": 361313,
-   "sha256": "43b8ce1b5a7f21df9fd3f6cb566039d23c3cf8a00f8caab48d43794b083714d4",
+   "sha256": "b72ee626bb94a99596c614d62dc460c91dea82a0621f3e377467febf30e26b8d",
    "text": "Калькулятор: столбик, дроби и уравнения с объяснением",
-   "new": "• в «Модах» появился blaxyT патчер"
+   "new": "• в «Модах» появился blaxyGram, неофициальный Telegram из точек и стекла"
   },
   {
    "id": "ai",
    "pkg": "xyz.blaxy.ai",
    "name": "blaxy AI",
-   "v": "2.4",
-   "code": 9,
-   "file": "blaxyai-2.4.apk",
+   "v": "2.5",
+   "code": 10,
+   "file": "blaxyai-2.5.apk",
    "size": 12448951,
-   "sha256": "b239a8e7938829f7cf10d7cca3dcd114c8880815f98eeefe19fef07159dc177e",
+   "sha256": "53ff3b5669f643d8d7b42b039d9a8b8a808adbcfeb104bffe374f9415036781d",
    "text": "Нейросети в одном месте: чат, управление телефоном и Claude Code",
-   "new": "• «Код» запускается, даже когда Termux спит\n• исправлен запуск «Кода» на новом Termux"
+   "new": "• в «Модах» появился blaxyGram, неофициальный Telegram из точек и стекла"
   },
   {
    "id": "patcher",
@@ -59,6 +59,18 @@
    "sha256": "0ab03dc169f8b2c98b981c38b616f3ab1df0d4b591f001a75e299577fb1764e5",
    "text": "Собирает неофициальный мод TikTok из точек прямо на телефоне. Ранний тест",
    "new": "• TikTok скачивается прямо внутри: нажми «Download APK» на странице APKMirror, файл сам попадёт в патчер\n• обрыв интернета не страшен, скачивание продолжится\n• внутри мод 1.3: скорость, полные числа, время и ответы в комментариях, вопрос перед лайком\n• новые функции мода почти не проверены, это тест\n• Play Защита может назвать его вредоносным: он переделывает TikTok"
+  },
+  {
+   "id": "gram",
+   "pkg": "xyz.blaxy.gram.personal",
+   "name": "blaxyGram",
+   "v": "1.0",
+   "code": 74259,
+   "file": "blaxyGram-1.0.apk",
+   "size": 96168642,
+   "sha256": "e80ac62ddb3a977d33914a3d0ee068d69672b4c72378d16d6fcb295e5e34d6d7",
+   "text": "Неофициальный Telegram из точек и стекла: плагины и фильтры сообщений",
+   "new": "• первая версия 1.0\n• плагины и фильтры сообщений\n• обновления и другие моды blaxy прямо внутри\n• код blaxyGram даём по запросу в канале @blaxymesh"
   }
  ]
 }
