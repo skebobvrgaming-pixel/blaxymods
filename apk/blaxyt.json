@@ -1,11 +1,11 @@
 {
- "v": 10,
- "name": "1.9",
+ "v": 11,
+ "name": "1.0",
  "api": 1,
  "tiktok": "47.9.3",
- "file": "blaxyT-up-10.zip",
- "size": 673931,
- "sha256": "267d12ebcf87099db4965b7a9f0af08d7389a52914b37a7b6aeff2e6f194686b",
- "sig": "k/cr8aAv0BvuQP2SYjiJzZGSF4WhXWJVGkVS7Jq054K8/tcKZ0EYijcuf9dA2jQLpGg9z+jqp6zWmz3AJeoWIVPHcafFlaocQmtj4HrGPb3dg7OWBijN+h0KsBTBW+cPRD8zGnuVC5QP//SGhsCy1/jG/lf0kvSYMO03EXDOe79/C3GmxOwQeAO1h9RElR8XPmdie2i9Y/vJ5do2o4p6hYNQhuuUJ9lcHBkpfT5tsXrO+KyX07k2uLZWo7xb8pck6OsY1LDOA+fEzhDdlR5sqUo3t6/UlestvtpOD366GieYjlMdK0+nLDpmyF442FxGq9pGAgaXCm4WF5//34x8ASZPJlN7QsRwnWJLE1N+sItfX3VOlq9rfgG9GYonq9BtjStNh7DX0+vPi4cdhmhrenWCQGnPD3zq7zsHfCuhktZYAiRmh4sg8uPpdGCViUPEKyE5Qi+RAX+knC3aQWwzDYkA8Jfyzc1IkeYPo6iuiMCiBBIr3jfueSDMbGnE1zo7",
- "new": "• значки у ника: владелец, рекламщик, помощник и другие, в каждом стиле свои\n• громкость и яркость полосой теперь на любом экране, а не только в «Рекомендациях»\n• значки в настоящих профилях и комментариях ещё не проверены: мешают, выключи в «Значки у ника»"
+ "file": "blaxyT-up-11.zip",
+ "size": 675705,
+ "sha256": "75d17ec39ab7402c83ad391c1a023c7d74255b5347c119cdf1eb8ad68a23ba29",
+ "sig": "M/PZfpcf4UuXAVKdJH/InoeBxXNeZX4h4zlZerDivWy6HJHwaFyN704Q+sEnIwG0dJpnUM2Wye8RbpFVfgOXoIvjJpAKyxmqUdb1AH7v4NxWbbJ+Apsul28axx8NulpSjm266kmZAqXS9jOwjNkofTZlN8nyCyPA8Gj1HLHccHc4Ar44FjedGpdG5kZN1g1++x+DpEtFldvQUES4JSH7tBtmtP5N2CszVo7Cr78RN2gwWwYMaw5D0Zfoh1AeYnXXrKFrdTqi7z9uzzvpE5cPM/MukclXLzzh/JhqpAiR0aVxgXNUKqGwaQEO7DYEtf9K159XQ7IjcNh4+IkVwg9xb5OcLldDS6AXxozroExTq/gL/A7cNkpSGrvlPzl1FohyHrZwqN8kM1Vr/GgeSY5kz7cJ/y2Tn++Td6xgxKJXDt5qMfuFNqmsQNIIJHmOCCM9jUyPLL/fWIVfBaMahQD0h1nYU7Hx+HMrtG51MNuF7xoR7du302FI1LwOaUUy2F/S",
+ "new": "• мод теперь версии 1.0, как все приложения blaxy. Это не откат, всё твоё на месте\n• онлайн: в настройках видно, сколько человек сейчас с blaxyT\n• счётчику уходит только случайный номер запуска, без ника. Выключается в «Онлайн»"
 }
