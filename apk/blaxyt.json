@@ -1,11 +1,11 @@
 {
- "v": 9,
- "name": "1.8",
+ "v": 10,
+ "name": "1.9",
  "api": 1,
  "tiktok": "47.9.3",
- "file": "blaxyT-up-9.zip",
- "size": 666541,
- "sha256": "82f7b984a6c6738c840dd2c775c8c71a03672bd737a79b14e5d28d0f1ee799f1",
- "sig": "0l/gqpI7M+w7xoZa0TdBR5s5HCm9aYyRvsWEkDELHx48+O7zj3Jp/l4JIp+XVRN8HT0EV1CltR/qeiGVo4ODZl1QAeKngk0EzonqUBShLQFeGCApYl+o+9m9IY6LfR2mFm0TIsMPllECfJkz61P5wsUQO73UpVEmPp35jR2WIF7e4Ajidw1jJTT6HkmU8Q5Fr7iLS0UMEaMx2Cj1W+fxedbpvU0vJ6rBjpaCf1tXL6o0ggyvLYFUNHsFnQkbXM5tHMQ8WnfMdhXsAFat5Goq9wteFS7J+xLQ0+AOgCUj2Swmh3+Bh07j8StcXwzkncDyLRweTZKQgAov4KUqqP/oCdGXDBmaygxbwqY/+ejQSBq5cQES8SSMMYGAo1rT3hbZtK8LCZSEh3lqdFNEyZHDlwuBNTpaehV+k8ywrp4ThFoiU4thtdKtouILxhKtUhA5jwDJxoNIydzj1Js6vzOoJd6XLZZFTDINoXYNXm61LsxZ+J/40Iv7Gaqxt3wFYyzJ",
- "new": "• Liquid Glass заново: капля под пальцем гнёт и сами значки, по краю радуга\n• цвет для лайка, избранного, комментариев и «Поделиться»\n• значки у видео под каждый стиль: фигуры Material 3, они же из точек, капли стекла\n• загрузку и значки можно взять от другого стиля\n• стекло с искажением работает на Android 13 и новее"
+ "file": "blaxyT-up-10.zip",
+ "size": 673931,
+ "sha256": "267d12ebcf87099db4965b7a9f0af08d7389a52914b37a7b6aeff2e6f194686b",
+ "sig": "k/cr8aAv0BvuQP2SYjiJzZGSF4WhXWJVGkVS7Jq054K8/tcKZ0EYijcuf9dA2jQLpGg9z+jqp6zWmz3AJeoWIVPHcafFlaocQmtj4HrGPb3dg7OWBijN+h0KsBTBW+cPRD8zGnuVC5QP//SGhsCy1/jG/lf0kvSYMO03EXDOe79/C3GmxOwQeAO1h9RElR8XPmdie2i9Y/vJ5do2o4p6hYNQhuuUJ9lcHBkpfT5tsXrO+KyX07k2uLZWo7xb8pck6OsY1LDOA+fEzhDdlR5sqUo3t6/UlestvtpOD366GieYjlMdK0+nLDpmyF442FxGq9pGAgaXCm4WF5//34x8ASZPJlN7QsRwnWJLE1N+sItfX3VOlq9rfgG9GYonq9BtjStNh7DX0+vPi4cdhmhrenWCQGnPD3zq7zsHfCuhktZYAiRmh4sg8uPpdGCViUPEKyE5Qi+RAX+knC3aQWwzDYkA8Jfyzc1IkeYPo6iuiMCiBBIr3jfueSDMbGnE1zo7",
+ "new": "• значки у ника: владелец, рекламщик, помощник и другие, в каждом стиле свои\n• громкость и яркость полосой теперь на любом экране, а не только в «Рекомендациях»\n• значки в настоящих профилях и комментариях ещё не проверены: мешают, выключи в «Значки у ника»"
 }
