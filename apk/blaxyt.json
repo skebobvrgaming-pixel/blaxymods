@@ -1,11 +1,11 @@
 {
- "v": 14,
+ "v": 15,
  "name": "1.0",
  "api": 1,
  "tiktok": "47.9.3",
- "file": "blaxyT-up-14.zip",
- "size": 683373,
- "sha256": "24bc4f3f20cb7e953e8d45131b4e8b61fee1084341000bcab5b6d959ea9ca7b6",
- "sig": "1tWOoeb5Tx8PDgKzv+FESVE93N2LlTrF1Ggo6XYHDb9db/WmOyNy0KlHDVFPPA+RFjDU+Zh8CAn8jUqkJDYiFnQhV26IZbCidanpggBvmZE+VVLoiheYi5bGp02vRS93KrW+TSbX2/9XaiD26AsQrZNE9i+Xz4zNKB64QCwVJwrseiuHKKDsRaPq86JBSrxnNj3MqVW/EdxChnUbSpDiCHvilXPIukZY2Pl3i3WvIGV2sd3JwpWQugG9aYdoNEWuHlGTS7IjBhWpP53OJXCRK8dZOZNsJG2nh21GpJK392UnVeq5UtlIWStvAlMCCxhoANZwRy68920k+3G6oIOp42QFJVRXTY9A8Y3SORhl4F7T1ZxpralhWAIaAyfTl9rlCI9jn45mj8Ptx1hEfMlubylHiZn/xC3P0iz6m/fGSAnwAR0MQ5llB6OQr4nh+hPDGvfKZjEM7iKcdVWyfiC0R8YEJrT0IGdUY0LmrvUjMJiyrRdmZTKHPGC/SU7vtzAb",
- "new": "• значки в профиле и сообщениях\n• нажми на значок, и увидишь, что он значит"
+ "file": "blaxyT-up-15.zip",
+ "size": 696001,
+ "sha256": "411ebd20d093d8aae377db965d0cebe3e3d2ae4b55956ed5eaeb9d7ab473d1c5",
+ "sig": "br1+Vc4lhC+RJ5iRUZEozC8pKyJ8oRVgCF6+QtTLXJCcYDkZCbsTdeBUaCJGF012Q1rCormkP3soLutZ8rJCJg23yYO7eRT1neOxWUOCfKS5Y9RFqFD2ijyQ8LAFcpgbfJn1vJN4Y4cr2MNLYygHlSYO0CKzjkSmm7dRuKPTCmKqErKJAzecvX4ZP9uBvaAEtfj/ICBxZm2gL1Ne7MCNNKPh3IOgyhHs768okTElOzcp2tvEILdMbudxGG7p2KeD4aqpqmlplGE3JkTSdYq9spkM/qTsbwznnjbkCXc0DgO1SJPvDu2GZa8y7juhqf+9Zlb6q7z+h3FKfEB0rbWE5bYPJV8RQcE4M/rAtStPFfoq0q2cwk04qqtWEZuBeB55c7cNAh29pXPzTdeDFtHk3K7Gcp8BJcIum973AArhOASj/sd4dGRPuckhhhjrIrhC9+AZBkAwmMZ0t27QjIcIXSjVIR34zXFFuxM2Tms8xF+jLmsveZbj1R55uLnVQRXz",
+ "new": "• 12 новых значков, теперь их 20\n• отсчёт, салют и гирлянда к Новому году\n• фильтр ленты: лайки, страны, без ИИ, скрытые авторы\n• «О видео»: копировать, на потом, повтор куска\n• экраном вниз пауза, тряхнуть и дальше"
 }
