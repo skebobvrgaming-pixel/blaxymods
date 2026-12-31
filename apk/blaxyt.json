@@ -1,11 +1,11 @@
 {
- "v": 8,
- "name": "1.7",
+ "v": 9,
+ "name": "1.8",
  "api": 1,
  "tiktok": "47.9.3",
- "file": "blaxyT-up-8.zip",
- "size": 659897,
- "sha256": "63591bf813461897e6fd20b529f63ec22113eda760b4d954c18f4861ea1cedb6",
- "sig": "ytdd9LMujGE+bUEkbMoxN5a9c158ThFmPcQKA2QUdgkze31uTMuXW+EXKvK/Z4S6ZFNqtnuPqO0fIxlbpdVAs4bfmx42wT7aT2JemIAa+OgUelRaQnZkfbcklTY/Dx+jk8pfmc1PSrd3p/eNy6Ki8M2EjnTWDh53/4Jg7N5rSMIsPtCFvEbIevpHB5rgoia5IKYu93WpBzmQuCcf6Wrke82C9HY/xkfUuQtMbiiV6aN2otMKspuYFy0i/hone99sCLlywWzzKcToYD4cNqfeeeHBUt6JjHG6pCDWjhG0K354Wkt+gtPIjx2PCPI6l6gFjVgw7sDmKi/4xC8V/YHnLArHnlAlVWsMldLviaUMGV99lslFofHA/OzqKoTLOmHojgMWYX8vkmMlXpqmYnG03ee2GAOSZn+S/2vVORAjAEtcDirxBstD3t2EaJSfvt9erALa9uj0cC0dRZO2nGMwBkkPA2YEMkunNjXwx1IIa1jo4/ged0hl43yfGI+G453x",
- "new": "• Liquid Glass заново: край панели гнёт видео под собой, по кромке радуга, как в стекле\n• полосы громкости и яркости из такого же стекла\n• настройки «Искажение края» и «Радуга» в разделе «Стиль и цвета»\n• стекло теперь показывает то видео, что под панелью\n• нужен Android 13 или новее, на старых стекло прежнее"
+ "file": "blaxyT-up-9.zip",
+ "size": 666541,
+ "sha256": "82f7b984a6c6738c840dd2c775c8c71a03672bd737a79b14e5d28d0f1ee799f1",
+ "sig": "0l/gqpI7M+w7xoZa0TdBR5s5HCm9aYyRvsWEkDELHx48+O7zj3Jp/l4JIp+XVRN8HT0EV1CltR/qeiGVo4ODZl1QAeKngk0EzonqUBShLQFeGCApYl+o+9m9IY6LfR2mFm0TIsMPllECfJkz61P5wsUQO73UpVEmPp35jR2WIF7e4Ajidw1jJTT6HkmU8Q5Fr7iLS0UMEaMx2Cj1W+fxedbpvU0vJ6rBjpaCf1tXL6o0ggyvLYFUNHsFnQkbXM5tHMQ8WnfMdhXsAFat5Goq9wteFS7J+xLQ0+AOgCUj2Swmh3+Bh07j8StcXwzkncDyLRweTZKQgAov4KUqqP/oCdGXDBmaygxbwqY/+ejQSBq5cQES8SSMMYGAo1rT3hbZtK8LCZSEh3lqdFNEyZHDlwuBNTpaehV+k8ywrp4ThFoiU4thtdKtouILxhKtUhA5jwDJxoNIydzj1Js6vzOoJd6XLZZFTDINoXYNXm61LsxZ+J/40Iv7Gaqxt3wFYyzJ",
+ "new": "• Liquid Glass заново: капля под пальцем гнёт и сами значки, по краю радуга\n• цвет для лайка, избранного, комментариев и «Поделиться»\n• значки у видео под каждый стиль: фигуры Material 3, они же из точек, капли стекла\n• загрузку и значки можно взять от другого стиля\n• стекло с искажением работает на Android 13 и новее"
 }
