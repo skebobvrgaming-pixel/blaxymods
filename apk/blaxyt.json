@@ -1,11 +1,11 @@
 {
- "v": 13,
+ "v": 14,
  "name": "1.0",
  "api": 1,
  "tiktok": "47.9.3",
- "file": "blaxyT-up-13.zip",
- "size": 677828,
- "sha256": "e9c2abd75cbc05755983e86033b1393e94abf9d41fd22e4f461dac0b27624d8d",
- "sig": "jYu7UncFDa0MnczfhcV8lUyyRGro7xgfcJhVS4CNRBiYwU02Y3HxtgwQ6Ov6M/Fksj9QDG2af8Aij9NbzsAwTHQcJIuI73Bh9fDqa6EiMelHUAKyhi1ruyHHg/OlEzsHNKuGCSwetm31IeKExAWidU7WgFP4U6qtE+CKVOR3f8mn7t4pgcDMrpOd4kavBGxJxNXor42drTCkIRUg38FX/91XGzxQVwOjquaWOB4v9kwDngK15RslQLeDA+hBw4et155c8wN80MYdR91G31rOjI117i4tOwIhBYdJzfJkyrCK7oI6Y9j0a1mPyN6CwNbnbY8g/y9OEbgjOFiUdqM3g/NeJoGWhqh23EYAd9bXKqdKcTs87lxhQzO3VJ4i25mt8vr0V5KpMiAIE7HlwHT/pPhbjbN+n///7qiClyXZ7tfslS44RqaYVjpCj0y0qKoxAeS65+FHvLWRfH40n7UssM+yTKQSPjdQxhAxvpAKAJuslEnpZ3biRomYM/9/sR0s",
- "new": "• значки теперь видны в профиле, а ещё в поиске, подписчиках, сообщениях и уведомлениях"
+ "file": "blaxyT-up-14.zip",
+ "size": 683373,
+ "sha256": "24bc4f3f20cb7e953e8d45131b4e8b61fee1084341000bcab5b6d959ea9ca7b6",
+ "sig": "1tWOoeb5Tx8PDgKzv+FESVE93N2LlTrF1Ggo6XYHDb9db/WmOyNy0KlHDVFPPA+RFjDU+Zh8CAn8jUqkJDYiFnQhV26IZbCidanpggBvmZE+VVLoiheYi5bGp02vRS93KrW+TSbX2/9XaiD26AsQrZNE9i+Xz4zNKB64QCwVJwrseiuHKKDsRaPq86JBSrxnNj3MqVW/EdxChnUbSpDiCHvilXPIukZY2Pl3i3WvIGV2sd3JwpWQugG9aYdoNEWuHlGTS7IjBhWpP53OJXCRK8dZOZNsJG2nh21GpJK392UnVeq5UtlIWStvAlMCCxhoANZwRy68920k+3G6oIOp42QFJVRXTY9A8Y3SORhl4F7T1ZxpralhWAIaAyfTl9rlCI9jn45mj8Ptx1hEfMlubylHiZn/xC3P0iz6m/fGSAnwAR0MQ5llB6OQr4nh+hPDGvfKZjEM7iKcdVWyfiC0R8YEJrT0IGdUY0LmrvUjMJiyrRdmZTKHPGC/SU7vtzAb",
+ "new": "• значки в профиле и сообщениях\n• нажми на значок, и увидишь, что он значит"
 }
