@@ -1,11 +1,11 @@
 {
- "v": 7,
- "name": "1.6",
+ "v": 8,
+ "name": "1.7",
  "api": 1,
  "tiktok": "47.9.3",
- "file": "blaxyT-up-7.zip",
- "size": 656635,
- "sha256": "5c9cc0d86c7e809db275917623b79297286da44b2fda1843bf2b93d8f82b3cf1",
- "sig": "D9l8N0OYRo69yHs9ecvIE63KMhKRGKaxr4+WbDQB/g1YUl4oh7o8r0vtBxVFKeyKRtU/kX/4LlgkjYYXmpmqwz6wdg1ZULUPNTM3l0vMgo1ct0sBu/4FPW1GwA6NYc/8k9a1qP0kTiBVhO5vfc2iByA1EmQz3VWQzG7QFSSg5MTz2Rg6FaqDnORK8eWKirXDpTK0FBPJ9VitUsAbf6Ee/DhBizzls2NifyCemtAv4LXLATiTt5sIqOgOfNn4C1B5ZA+O6ZS1vFUB0htpfXmyjhFz8SUOaBBJupLhR+B6zgl4iFZPGrfTc0tDUxM9IuVtazbonRJCs0/Iji1PDZ5GAXvnU22Kx4hA/vX1a1fCQtFfDBQ2ZyT8HzLca/Y+ExU+Fmq5C1Ow4+y4ftQ1MyPTsD4JY4piHVguy0V/jjpZiuO8zPJv94wfnuXSY3rJZF3UH/LF27igf6+WnRLzhWJqs4on3pibiqIJ9/Dt5xBrjN+LLlA7Q/fMxWBecpCR+nwe",
- "new": "• пять стилей: Material 3 Expressive, Material You, Fluent, Liquid Glass и наши точки, у каждого своя нижняя панель\n• свой акцентный цвет и цвет лайка\n• громкость и яркость тянутся пальцем, без ступенек\n• «О видео», девять быстрых кнопок, отсвет видео, глубина листания\n• громкость пальцем и новые окна вживую ещё не проверены: мешает, выключи в настройках"
+ "file": "blaxyT-up-8.zip",
+ "size": 659897,
+ "sha256": "63591bf813461897e6fd20b529f63ec22113eda760b4d954c18f4861ea1cedb6",
+ "sig": "ytdd9LMujGE+bUEkbMoxN5a9c158ThFmPcQKA2QUdgkze31uTMuXW+EXKvK/Z4S6ZFNqtnuPqO0fIxlbpdVAs4bfmx42wT7aT2JemIAa+OgUelRaQnZkfbcklTY/Dx+jk8pfmc1PSrd3p/eNy6Ki8M2EjnTWDh53/4Jg7N5rSMIsPtCFvEbIevpHB5rgoia5IKYu93WpBzmQuCcf6Wrke82C9HY/xkfUuQtMbiiV6aN2otMKspuYFy0i/hone99sCLlywWzzKcToYD4cNqfeeeHBUt6JjHG6pCDWjhG0K354Wkt+gtPIjx2PCPI6l6gFjVgw7sDmKi/4xC8V/YHnLArHnlAlVWsMldLviaUMGV99lslFofHA/OzqKoTLOmHojgMWYX8vkmMlXpqmYnG03ee2GAOSZn+S/2vVORAjAEtcDirxBstD3t2EaJSfvt9erALa9uj0cC0dRZO2nGMwBkkPA2YEMkunNjXwx1IIa1jo4/ged0hl43yfGI+G453x",
+ "new": "• Liquid Glass заново: край панели гнёт видео под собой, по кромке радуга, как в стекле\n• полосы громкости и яркости из такого же стекла\n• настройки «Искажение края» и «Радуга» в разделе «Стиль и цвета»\n• стекло теперь показывает то видео, что под панелью\n• нужен Android 13 или новее, на старых стекло прежнее"
 }
