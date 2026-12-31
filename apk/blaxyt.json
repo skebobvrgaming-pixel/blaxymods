@@ -1,11 +1,11 @@
 {
- "v": 11,
+ "v": 12,
  "name": "1.0",
  "api": 1,
  "tiktok": "47.9.3",
- "file": "blaxyT-up-11.zip",
- "size": 675705,
- "sha256": "75d17ec39ab7402c83ad391c1a023c7d74255b5347c119cdf1eb8ad68a23ba29",
- "sig": "M/PZfpcf4UuXAVKdJH/InoeBxXNeZX4h4zlZerDivWy6HJHwaFyN704Q+sEnIwG0dJpnUM2Wye8RbpFVfgOXoIvjJpAKyxmqUdb1AH7v4NxWbbJ+Apsul28axx8NulpSjm266kmZAqXS9jOwjNkofTZlN8nyCyPA8Gj1HLHccHc4Ar44FjedGpdG5kZN1g1++x+DpEtFldvQUES4JSH7tBtmtP5N2CszVo7Cr78RN2gwWwYMaw5D0Zfoh1AeYnXXrKFrdTqi7z9uzzvpE5cPM/MukclXLzzh/JhqpAiR0aVxgXNUKqGwaQEO7DYEtf9K159XQ7IjcNh4+IkVwg9xb5OcLldDS6AXxozroExTq/gL/A7cNkpSGrvlPzl1FohyHrZwqN8kM1Vr/GgeSY5kz7cJ/y2Tn++Td6xgxKJXDt5qMfuFNqmsQNIIJHmOCCM9jUyPLL/fWIVfBaMahQD0h1nYU7Hx+HMrtG51MNuF7xoR7du302FI1LwOaUUy2F/S",
- "new": "• мод теперь версии 1.0, как все приложения blaxy. Это не откат, всё твоё на месте\n• онлайн: в настройках видно, сколько человек сейчас с blaxyT\n• счётчику уходит только случайный номер запуска, без ника. Выключается в «Онлайн»"
+ "file": "blaxyT-up-12.zip",
+ "size": 675858,
+ "sha256": "b8a631aa2b5f2cc5ff1f351493491de43052e695c9a450e8bf91a6637a313913",
+ "sig": "eDI0SutZk9/owSfUTG9JUEsXMssu0iyGpMzQO6dU5SmDd9Z/dINR7PZ4clqmSwC+Nt45N3G+SLI9PZgnq8mxySw1Oyhp2GeVUDvOqilYs3+dfhk0UgrlwqncXEV8pCk8rcK++7g9T7ArYJtUsTC2CMDS6HwdUX2wTQr6wgWdig23wCndiTmcqV7x20wIP2gmJxZ12zUEgjWvvwhSSda7B2VS8rpJNghyPjxvazp+ot6Eu6TGecH2d6sPxW/JoIeXwXu/7zHiBkPQvjTeiFYrPJEft45JHwQnYKXSmxhDe0vbVQf2iZYYtWgzCkX4o2f9vfgWdMgyMDrr39tzduKzI/EmtCgYbW2WBR5CpQ3yPWWSEBFTS/Czr90MSYi67ATiE0eZkLg+W3fPdJE/T6XGra48K6Dc8AD0YORONtmdmf1uhpk4ZRhxqM0cwuqx4LWan7WjFOtqH0mcHPTkWx9Lg9Q8FzA0i/uAYwo/gh20rcyaweCajCgJrdRPZWXR5uGy",
+ "new": "• новый значок у ника появляется за несколько минут, а не за шесть часов"
 }
